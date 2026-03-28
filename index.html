@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>General Knowledge Quiz</title>
+    <!-- Importing Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <header class="quiz-header">
+            <h1>General Knowledge Quiz</h1>
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="quiz-meta">
+                <span class="question-tracker">Question <span id="current-question-num">1</span> of 10</span>
+                <span class="score-tracker">Score: <span id="score">0</span></span>
+            </div>
+        </header>
+
+        <main id="quiz-main">
+            <h2 id="question" class="question-text">Loading question...</h2>
+            <div id="options" class="options-grid">
+                <!-- Options will be dynamically rendered here -->
+            </div>
+            <div id="feedback" class="feedback hidden">
+                <span id="feedback-icon" class="feedback-icon"></span>
+                <span id="feedback-text"></span>
+            </div>
+            <button id="next-btn" class="btn btn-primary hidden">Next Question</button>
+        </main>
+
+        <section id="result" class="result-section hidden">
+            <h2 class="result-title">Quiz Completed!</h2>
+            <div class="score-circle">
+                <span id="final-score" class="final-score">0</span>
+                <span class="total-score">/ 10</span>
+            </div>
+            <p id="result-message" class="result-message"></p>
+            <button id="restart-btn" class="btn btn-primary">Restart Quiz</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
